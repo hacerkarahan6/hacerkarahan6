@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Hacer! 👋
 
-<!--
-**hacerkarahan6/hacerkarahan6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer and Computer Programming student passionate about backend development, database management, and problem-solving.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Skills
+- **Languages:** Python, C++, SQL, HTML5, CSS3
+- **Databases:** MySQL, Relational Database Design
+- **Tools & Environments:** VS Code, Git, GitHub
+- **Core Concepts:** OOP (Object-Oriented Programming), Data Structures, Algorithms
+
+---
+
+### 🌐 Connect with Me
+- **LinkedIn:** [linkedin.com/in/hacerkarahan](https://www.linkedin.com/in/hacerkarahan)
